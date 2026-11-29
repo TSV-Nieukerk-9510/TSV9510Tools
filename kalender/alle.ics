@@ -618,61 +618,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031SB9QOU0000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261128T110000Z
-DTSTART:20261128T110000Z
-DTEND:20261128T121000Z
-SUMMARY:D1: H JSG GW Vernum / RW Geldern
-LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
- 47647 Kerken
-DESCRIPTION:Mannschaft: D-Junioren - TSV Nieukerk\nBegegnung: TSV Nieukerk 
- – JSG GW Vernum / RW Geldern\nArt: Heimspiel\nAnstoß: Samstag\, 28. Nov
- ember 2026\, 12:00 Uhr\nWettbewerb: Kreisliga B\, 8. Spieltag\nSpielnummer
- : 221781038\nStaffel-ID: 221781\nSpielstätte: Kunstrasenplatz\, Kunstrase
- n TSV Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen 
- Düwel 16\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nS
- piel auf FUSSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-jsg-gw-ve
- rnum-rw-geldern/-/spiel/031SB9QOU0000000VS5489BTVTPHHFPR\nSportanlage in G
- oogle Maps: https://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+
- Kerken\nStaffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-
- -aufstiegsrunde-gr-2-kreis-kleve-geldern-d-junioren-kreisliga-b-d-junioren
- -saison2627-niederrhein/-/spieldatum/2026-12-03/staffel/031SAV8VJ4000003VS
- 5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.
- github.io/TSV9510Tools/index.html?team=tsv-d1
-URL:https://www.fussball.de/spiel/tsv-nieukerk-jsg-gw-vernum-rw-geldern/-/s
- piel/031SB9QOU0000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031SBDRVDS000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261128T120000Z
-DTSTART:20261128T120000Z
-DTEND:20261128T132500Z
-SUMMARY:C1: A BV Sturm Wissel
-LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
- 7 Kerken
-DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk\nBegegnung: BV
-  Sturm Wissel – JSG Aldekerk / Nieukerk\nArt: Auswärtsspiel\nHinweis: L
- aut FUSSBALL.DE hat der Gegner Heimrecht\, der Spielort ist aber unsere ei
- gene Anlage.\nAnstoß: Samstag\, 28. November 2026\, 13:00 Uhr\nWettbewerb
- : Kreisliga A\, 8. Spieltag\nSpielnummer: 221785040\nStaffel-ID: 221785\nS
- pielstätte: Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\,
-  47647 Kerken\nAnschrift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Na
- turrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fuss
- ball.de/spiel/bv-sturm-wissel-jsg-aldekerk-nieukerk/-/spiel/031SBDRVDS0000
- 00VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.de/maps
- ?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: https://w
- ww.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-c-junioren-kreisli
- ga-a-c-junioren-saison2627-niederrhein/-/spieldatum/2026-12-09/staffel/031
- SBC1K8K000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv
- -nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-c1
-URL:https://www.fussball.de/spiel/bv-sturm-wissel-jsg-aldekerk-nieukerk/-/s
- piel/031SBDRVDS000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:031SBJJN58000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20261128T131500Z
 DTSTART:20261128T131500Z
