@@ -475,60 +475,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031SBJJN58000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261128T131500Z
-DTSTART:20261128T131500Z
-DTEND:20261128T144000Z
-SUMMARY:C2: H Kevelaerer SV III
-LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
- 7 Kerken
-DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
-  JSG Aldekerk / Nieukerk II – Kevelaerer SV III\nArt: Heimspiel\nAnstoß
- : Samstag\, 28. November 2026\, 14:15 Uhr\nWettbewerb: Kreisliga B\, 8. Sp
- ieltag\nSpielnummer: 221792037\nStaffel-ID: 221792\nSpielstätte: Rasenpla
- tz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschr
- ift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Naturrasen\nSchiedsrich
- ter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-ald
- ekerk-nieukerk-ii-kevelaerer-sv-iii/-/spiel/031SBJJN58000000VS5489BTVTPHHF
- PR\nSportanlage in Google Maps: https://www.google.de/maps?q=Am+Aermen+D%C
- 3%BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/s
- pieltag/kreisliga-b--vorrunde-gr-3-kreis-kleve-geldern-c-junioren-kreislig
- a-b-c-junioren-saison2627-niederrhein/-/spieldatum/2026-11-25/staffel/031S
- BD22NG000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-
- nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-c2
-URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-kevelaerer-sv-ii
- i/-/spiel/031SBJJN58000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031SBS7IVG000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261129T100000Z
-DTSTART:20261129T100000Z
-DTEND:20261129T114500Z
-SUMMARY:A1: A SSV 1953 Reichswalde
-LOCATION:Kunstrasenplatz\, Sportzentrum Oberstadt Platz 2\, Materborner All
- ee\, 47533 Kleve
-DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
- ung: SSV 1953 Reichswalde – JSG FC Aldekerk / TSV Nieukerk\nArt: Auswär
- tsspiel\nAnstoß: Sonntag\, 29. November 2026\, 11:00 Uhr\nWettbewerb: Kre
- isliga A\, 10. Spieltag\nSpielnummer: 221773056\nStaffel-ID: 221773\nSpiel
- stätte: Kunstrasenplatz\, Sportzentrum Oberstadt Platz 2\, Materborner Al
- lee\, 47533 Kleve\nAnschrift: Materborner Allee\, 47533 Kleve\nPlatzart: K
- unstrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fus
- sball.de/spiel/ssv-1953-reichswalde-jsg-aldekerk-nieukerk/-/spiel/031SBS7I
- VG000000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.d
- e/maps?q=Materborner+Allee%2C+47533+Kleve\nStaffel und Tabelle: https://ww
- w.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-a-junioren-kreislig
- a-a-a-junioren-saison2627-niederrhein/-/spieldatum/2026-12-12/staffel/031R
- V8ICJS000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-
- nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-a1
-URL:https://www.fussball.de/spiel/ssv-1953-reichswalde-jsg-aldekerk-nieuker
- k/-/spiel/031SBS7IVG000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:031SBMNT40000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20261129T100000Z
 DTSTART:20261129T100000Z
@@ -552,6 +498,33 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  /TSV9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-sv-19-straelen-ii/-
  /spiel/031SBMNT40000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031SBJJN58000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20261202T173000Z
+DTSTART:20261202T173000Z
+DTEND:20261202T185500Z
+SUMMARY:C2: H Kevelaerer SV III
+LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
+ 7 Kerken
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  JSG Aldekerk / Nieukerk II – Kevelaerer SV III\nArt: Heimspiel\nAnstoß
+ : Mittwoch\, 2. Dezember 2026\, 18:30 Uhr\nWettbewerb: Kreisliga B\, 8. Sp
+ ieltag\nSpielnummer: 221792037\nStaffel-ID: 221792\nSpielstätte: Rasenpla
+ tz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschr
+ ift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Naturrasen\nSchiedsrich
+ ter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-ald
+ ekerk-nieukerk-ii-kevelaerer-sv-iii/-/spiel/031SBJJN58000000VS5489BTVTPHHF
+ PR\nSportanlage in Google Maps: https://www.google.de/maps?q=Am+Aermen+D%C
+ 3%BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/s
+ pieltag/kreisliga-b--vorrunde-gr-3-kreis-kleve-geldern-c-junioren-kreislig
+ a-b-c-junioren-saison2627-niederrhein/-/spieldatum/2026-12-02/staffel/031S
+ BD22NG000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-
+ nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-kevelaerer-sv-ii
+ i/-/spiel/031SBJJN58000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1313,6 +1286,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:031SBS7MGS000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270425T090000Z
+DTSTART:20270425T090000Z
+DTEND:20270425T104500Z
+SUMMARY:A1: A JSG SV/SGE Bedburg-Hau
+LOCATION:Rasenplatz\, Sportanlage SV Bedburg-Hau\, Antoniterstr. 62\, 47551
+  Bedburg-Hau
+DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
+ ung: JSG SV/SGE Bedburg-Hau – JSG FC Aldekerk / TSV Nieukerk\nArt: Ausw
+ ärtsspiel\nAnstoß: Sonntag\, 25. April 2027\, 11:00 Uhr\nWettbewerb: Kre
+ isliga A\, 18. Spieltag\nSpielnummer: 221773108\nStaffel-ID: 221773\nSpiel
+ stätte: Rasenplatz\, Sportanlage SV Bedburg-Hau\, Antoniterstr. 62\, 4755
+ 1 Bedburg-Hau\nAnschrift: Antoniterstr. 62\, 47551 Bedburg-Hau\nPlatzart: 
+ Naturrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fu
+ ssball.de/spiel/jsg-sv-sge-bedburg-hau-jsg-aldekerk-nieukerk/-/spiel/031SB
+ S7MGS000000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.googl
+ e.de/maps?q=Antoniterstr.+62%2C+47551+Bedburg-Hau\nStaffel und Tabelle: ht
+ tps://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-a-junioren-
+ kreisliga-a-a-junioren-saison2627-niederrhein/-/spieldatum/2027-04-25/staf
+ fel/031RV8ICJS000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: http
+ s://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-a1
+URL:https://www.fussball.de/spiel/jsg-sv-sge-bedburg-hau-jsg-aldekerk-nieuk
+ erk/-/spiel/031SBS7MGS000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031SBMO17K000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20270425T090000Z
 DTSTART:20270425T090000Z
@@ -1336,6 +1336,33 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-jsg-sge-sv-bedburg-
  hau/-/spiel/031SBMO17K000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031SBMO0TG000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270502T090000Z
+DTSTART:20270502T090000Z
+DTEND:20270502T103500Z
+SUMMARY:B1: A JSG Broekhuysen / Herongen / Wa-Wa
+LOCATION:Kunstrasenplatz\, SF Broekhuysen Kunstrasen\, Op den Bökel\, 4763
+ 8 Straelen
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
+ G Broekhuysen / Herongen / Wa-Wa – JSG Nieukerk / Aldekerk\nArt: Auswär
+ tsspiel\nAnstoß: Sonntag\, 2. Mai 2027\, 11:00 Uhr\nWettbewerb: Kreisliga
+  A\, 19. Spieltag\nSpielnummer: 221770114\nStaffel-ID: 221770\nSpielstätt
+ e: Kunstrasenplatz\, SF Broekhuysen Kunstrasen\, Op den Bökel\, 47638 Str
+ aelen\nAnschrift: Op den Bökel\, 47638 Straelen\nPlatzart: Kunstrasen\nSc
+ hiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spie
+ l/jsg-broekhuysen-herongen-wa-wa-jsg-nieukerk-aldekerk/-/spiel/031SBMO0TG0
+ 00000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.de/m
+ aps?q=Op+den+B%C3%B6kel%2C+47638+Straelen\nStaffel und Tabelle: https://ww
+ w.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-b-junioren-kreislig
+ a-a-b-junioren-saison2627-niederrhein/-/spieldatum/2027-05-02/staffel/031R
+ V62OCO000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-
+ nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
+URL:https://www.fussball.de/spiel/jsg-broekhuysen-herongen-wa-wa-jsg-nieuke
+ rk-aldekerk/-/spiel/031SBMO0TG000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
