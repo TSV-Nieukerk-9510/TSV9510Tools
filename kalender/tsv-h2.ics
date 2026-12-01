@@ -36,33 +36,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031JH99TI8000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
-DTSTAMP:20261127T190000Z
-DTSTART:20261127T190000Z
-DTEND:20261127T204500Z
-SUMMARY:A FC Aldekerk 1928/52 II
-LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
- 7647 Kerken
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: FC Aldekerk 19
- 28/52 II – TSV Nieukerk II\nArt: Auswärtsspiel\nAnstoß: Freitag\, 27. 
- November 2026\, 20:00 Uhr\nWettbewerb: Kreisliga B\, 14. Spieltag\nSpielnu
- mmer: 220602105\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, FC Al
- dekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnschrift: Kempene
- r Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\n
- Spiel auf FUSSBALL.DE: https://www.fussball.de/spiel/fc-aldekerk-1928-52-i
- i-tsv-nieukerk-ii/-/spiel/031JH99TI8000000VS5489BUVVKNMR0J\nSportanlage in
-  Google Maps: https://www.google.de/maps?q=Kempener+Landstr.%2C+47647+Kerk
- en\nStaffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-grup
- pe-2-kreis-kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spiel
- datum/2026-11-27/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersic
- ht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.ht
- ml?team=tsv-h2
-URL:https://www.fussball.de/spiel/fc-aldekerk-1928-52-ii-tsv-nieukerk-ii/-/
- spiel/031JH99TI8000000VS5489BUVVKNMR0J
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:031JH99T7O000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20261206T120000Z
 DTSTART:20261206T120000Z
@@ -86,6 +59,33 @@ DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
  ex.html?team=tsv-h2
 URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-fc-aldekerk-1928-52-iii/-
  /spiel/031JH99T7O000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031JH99TI8000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20261209T190000Z
+DTSTART:20261209T190000Z
+DTEND:20261209T204500Z
+SUMMARY:A FC Aldekerk 1928/52 II
+LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
+ 7647 Kerken
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: FC Aldekerk 19
+ 28/52 II – TSV Nieukerk II\nArt: Auswärtsspiel\nAnstoß: Mittwoch\, 9. 
+ Dezember 2026\, 20:00 Uhr\nWettbewerb: Kreisliga B\, 14. Spieltag\nSpielnu
+ mmer: 220602105\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, FC Al
+ dekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnschrift: Kempene
+ r Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\n
+ Spiel auf FUSSBALL.DE: https://www.fussball.de/spiel/fc-aldekerk-1928-52-i
+ i-tsv-nieukerk-ii/-/spiel/031JH99TI8000000VS5489BUVVKNMR0J\nSportanlage in
+  Google Maps: https://www.google.de/maps?q=Kempener+Landstr.%2C+47647+Kerk
+ en\nStaffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-grup
+ pe-2-kreis-kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spiel
+ datum/2026-12-09/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersic
+ ht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.ht
+ ml?team=tsv-h2
+URL:https://www.fussball.de/spiel/fc-aldekerk-1928-52-ii-tsv-nieukerk-ii/-/
+ spiel/031JH99TI8000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -298,32 +298,6 @@ DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
  v-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h2
 URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-sv-issum/-/spiel/031JH9AB
  B8000000VS5489BUVVKNMR0J
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031JH9AA24000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
-DTSTAMP:20270418T110000Z
-DTSTART:20270418T110000Z
-DTEND:20270418T124500Z
-SUMMARY:A SV 19 Sevelen II
-LOCATION:Kunstrasenplatz\, SV Sevelen Kunstrasen\, Koetherdyck 22\, 47661 I
- ssum
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: SV 19 Sevelen 
- II – TSV Nieukerk II\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 18. April 
- 2027\, 13:00 Uhr\nWettbewerb: Kreisliga B\, 23. Spieltag\nSpielnummer: 220
- 602177\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, SV Sevelen Kun
- strasen\, Koetherdyck 22\, 47661 Issum\nAnschrift: Koetherdyck 22\, 47661 
- Issum\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.D
- E: https://www.fussball.de/spiel/sv-19-sevelen-ii-tsv-nieukerk-ii/-/spiel/
- 031JH9AA24000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: https://www.
- google.de/maps?q=Koetherdyck+22%2C+47661+Issum\nStaffel und Tabelle: https
- ://www.fussball.de/spieltag/kreisliga-b-gruppe-2-kreis-kleve-geldern-kreis
- liga-b-herren-saison2627-niederrhein/-/spieldatum/2027-04-18/staffel/031JA
- MD8UG000009VS5489BUVVKNMR0J-G\nSpielübersicht der Webseite: https://tsv-n
- ieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h2
-URL:https://www.fussball.de/spiel/sv-19-sevelen-ii-tsv-nieukerk-ii/-/spiel/
- 031JH9AA24000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
