@@ -893,6 +893,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032P7UL6SG000000VS5489BUVT7T9F23@tsv-nieukerk-9510.github.io
+DTSTAMP:20261206T093000Z
+DTSTART:20261206T093000Z
+DTEND:20261206T111500Z
+SUMMARY:B-JUNIOREN-JSG-NIEUKERK-ALDEKERK: A Kevelaerer SV
+LOCATION:Halle\, Halle Gesamtschule Goch\, Leeger-Weezer-Weg\, 47574 Goch
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: Ke
+ velaerer SV – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß: Son
+ ntag\, 6. Dezember 2026\, 10:30 Uhr\nWettbewerb: Hallen-Kreisturnier\nSpie
+ lnummer: 372560007\nStaffel-ID: 372560\nSpielstätte: Halle\, Halle Gesamt
+ schule Goch\, Leeger-Weezer-Weg\, 47574 Goch\nAnschrift: Leeger-Weezer-Weg
+ \, 47574 Goch\nPlatzart: Halle\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBAL
+ L.DE: https://www.fussball.de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/
+ spiel/032P7UL6SG000000VS5489BUVT7T9F23\nSportanlage in Google Maps: https:
+ //www.google.de/maps?q=Leeger-Weezer-Weg%2C+47574+Goch\nStaffel und Tabell
+ e: https://www.fussball.de/spieltag/gruppe-b-kreis-kleve-geldern-b-juniore
+ n-hallen-kreisturnier-b-junioren-saison2627-niederrhein/-/spieldatum/2026-
+ 12-06/staffel/032P7TRKG800000AVS5489BUVT7T9F23-G\nSpielübersicht der Webs
+ eite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=b-j
+ unioren-jsg-nieukerk-aldekerk
+URL:https://www.fussball.de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/spi
+ el/032P7UL6SG000000VS5489BUVT7T9F23
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031SBS7ITG000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20261206T100000Z
 DTSTART:20261206T100000Z
@@ -1246,6 +1272,28 @@ DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: TSV Nieukerk –
  ps://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
 URL:https://www.fussball.de/spiel/tsv-nieukerk-sv-viktoria-goch-ii/-/spiel/
  031JH22HN0000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:032TDQC3BG000000VS5489BUVSA3K24A@tsv-nieukerk-9510.github.io
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T152500Z
+SUMMARY:C2: A SSV Strümp C2
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  SSV Strümp C2 – JSG Aldekerk / Nieukerk II\nArt: Auswärtsspiel\nAnsto
+ ß: Samstag\, 9. Januar 2027\, 15:00 Uhr\nWettbewerb: Kreisfreundschaftssp
+ iele\nSpielnummer: 250061218\nStaffel-ID: 250061\nSchiedsrichter: k. A.\n\
+ nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/ssv-struemp-c2-jsg-a
+ ldekerk-nieukerk-ii/-/spiel/032TDQC3BG000000VS5489BUVSA3K24A\nStaffel und 
+ Tabelle: https://www.fussball.de/spieltag/fs-cj-k-fs-kk-1-kreis-kempen-kre
+ feld-c-junioren-kreis-fs-c-junioren-saison2627-niederrhein/-/spieldatum/20
+ 27-01-09/staffel/0315V5NVOG000000VS5489BUVSBBVPEU-D\nSpielübersicht der W
+ ebseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=
+ jsg-c2
+URL:https://www.fussball.de/spiel/ssv-struemp-c2-jsg-aldekerk-nieukerk-ii/-
+ /spiel/032TDQC3BG000000VS5489BUVSA3K24A
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -91,6 +91,28 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032TDQC3BG000000VS5489BUVSA3K24A@tsv-nieukerk-9510.github.io
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T152500Z
+SUMMARY:A SSV Strümp C2
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  SSV Strümp C2 – JSG Aldekerk / Nieukerk II\nArt: Auswärtsspiel\nAnsto
+ ß: Samstag\, 9. Januar 2027\, 15:00 Uhr\nWettbewerb: Kreisfreundschaftssp
+ iele\nSpielnummer: 250061218\nStaffel-ID: 250061\nSchiedsrichter: k. A.\n\
+ nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/ssv-struemp-c2-jsg-a
+ ldekerk-nieukerk-ii/-/spiel/032TDQC3BG000000VS5489BUVSA3K24A\nStaffel und 
+ Tabelle: https://www.fussball.de/spieltag/fs-cj-k-fs-kk-1-kreis-kempen-kre
+ feld-c-junioren-kreis-fs-c-junioren-saison2627-niederrhein/-/spieldatum/20
+ 27-01-09/staffel/0315V5NVOG000000VS5489BUVSBBVPEU-D\nSpielübersicht der W
+ ebseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=
+ jsg-c2
+URL:https://www.fussball.de/spiel/ssv-struemp-c2-jsg-aldekerk-nieukerk-ii/-
+ /spiel/032TDQC3BG000000VS5489BUVSA3K24A
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032T3HJAOC000000VS5489BTVV1E3JJR@tsv-nieukerk-9510.github.io
 DTSTAMP:20270116T130000Z
 DTSTART:20270116T130000Z

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TSV 95/10 Nieukerk e.V.//TSV9510Tools//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B-Junioren - JSG Nieukerk / Aldekerk (2627)
+X-WR-CALDESC:Spielplan B-Junioren - JSG Nieukerk / Aldekerk - automatisch v
+ on fussball.de
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:032P7UL6SG000000VS5489BUVT7T9F23@tsv-nieukerk-9510.github.io
+DTSTAMP:20261206T093000Z
+DTSTART:20261206T093000Z
+DTEND:20261206T111500Z
+SUMMARY:A Kevelaerer SV
+LOCATION:Halle\, Halle Gesamtschule Goch\, Leeger-Weezer-Weg\, 47574 Goch
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: Ke
+ velaerer SV – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß: Son
+ ntag\, 6. Dezember 2026\, 10:30 Uhr\nWettbewerb: Hallen-Kreisturnier\nSpie
+ lnummer: 372560007\nStaffel-ID: 372560\nSpielstätte: Halle\, Halle Gesamt
+ schule Goch\, Leeger-Weezer-Weg\, 47574 Goch\nAnschrift: Leeger-Weezer-Weg
+ \, 47574 Goch\nPlatzart: Halle\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBAL
+ L.DE: https://www.fussball.de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/
+ spiel/032P7UL6SG000000VS5489BUVT7T9F23\nSportanlage in Google Maps: https:
+ //www.google.de/maps?q=Leeger-Weezer-Weg%2C+47574+Goch\nStaffel und Tabell
+ e: https://www.fussball.de/spieltag/gruppe-b-kreis-kleve-geldern-b-juniore
+ n-hallen-kreisturnier-b-junioren-saison2627-niederrhein/-/spieldatum/2026-
+ 12-06/staffel/032P7TRKG800000AVS5489BUVT7T9F23-G\nSpielübersicht der Webs
+ eite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=b-j
+ unioren-jsg-nieukerk-aldekerk
+URL:https://www.fussball.de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/spi
+ el/032P7UL6SG000000VS5489BUVT7T9F23
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

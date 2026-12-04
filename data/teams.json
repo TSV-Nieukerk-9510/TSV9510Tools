@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T07:57:10+00:00",
+  "generated": "2026-12-04T20:53:01+00:00",
   "season": "2627",
   "club": {
     "id": "00ES8GN8UK0000ALVV0AG08LVUPGND5I",
@@ -221,6 +221,20 @@
       "calendar": "kalender/tsv-em.ics",
       "duration": 60,
       "kickoff": "10:30"
+    },
+    {
+      "id": "032P6EHIBG000000VS5489BSVSAJ3GMO",
+      "slug": "b-junioren-jsg-nieukerk-aldekerk",
+      "name": "B-Junioren - JSG Nieukerk / Aldekerk",
+      "short": "B-JUNIOREN-JSG-NIEUKERK-ALDEKERK",
+      "group": "sonstige",
+      "order": 904,
+      "url": "https://www.fussball.de/mannschaft/jsg-nieukerk-aldekerk-tsv-nieukerk-niederrhein/-/saison/2627/team-id/032P6EHIBG000000VS5489BSVSAJ3GMO",
+      "active": true,
+      "mapped": false,
+      "calendar": "kalender/b-junioren-jsg-nieukerk-aldekerk.ics",
+      "duration": 105,
+      "kickoff": "15:00"
     }
   ]
 }
