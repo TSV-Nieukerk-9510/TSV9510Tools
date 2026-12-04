@@ -1072,6 +1072,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:031JH220GO000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20261210T190000Z
+DTSTART:20261210T190000Z
+DTEND:20261210T204500Z
+SUMMARY:Herren 1: H BV Sturm Wissel
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: TSV Nieukerk – 
+ BV Sturm Wissel\nArt: Heimspiel\nAnstoß: Donnerstag\, 10. Dezember 2026\,
+  20:00 Uhr\nWettbewerb: Kreisliga A\, 14. Spieltag\nSpielnummer: 220545105
+ \nStaffel-ID: 220545\nSpielstätte: Kunstrasenplatz\, Kunstrasen TSV Nieuk
+ erk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwel 16\,
+  47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf FU
+ SSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-bv-sturm-wissel/-/sp
+ iel/031JH220GO000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: https://
+ www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel und 
+ Tabelle: https://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-
+ kreisliga-a-herren-saison2627-niederrhein/-/spieldatum/2026-12-10/staffel/
+ 031B925F1400000AVS5489BUVV628VP4-G\nSpielübersicht der Webseite: https://
+ tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
+URL:https://www.fussball.de/spiel/tsv-nieukerk-bv-sturm-wissel/-/spiel/031J
+ H220GO000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031JH9AGI0000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20261211T190000Z
 DTSTART:20261211T190000Z
@@ -1224,28 +1250,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031JH220GO000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
-DTSTAMP:20261216T190000Z
-DTSTART:20261216T190000Z
-DTEND:20261216T204500Z
-SUMMARY:Herren 1: A BV Sturm Wissel
-LOCATION:Rasenplatz\, Sportanlage BV Sturm Wissel\, Anton-Heuken-Str. 10\, 
- 47546 Kalkar
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: BV Sturm Wissel 
- – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Mittwoch\, 16. Dezember 20
- 26\, 20:00 Uhr\nWettbewerb: Kreisliga A\, 14. Spieltag\nSpielnummer: 22054
- 5105\nStaffel-ID: 220545\nSpielstätte: Rasenplatz\, Sportanlage BV Sturm 
- Wissel\, Anton-Heuken-Str. 10\, 47546 Kalkar\nAnschrift: Anton-Heuken-Str.
-  10\, 47546 Kalkar\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\nSpiel a
- uf FUSSBALL.DE: https://www.fussball.de/spiel/bv-sturm-wissel-tsv-nieukerk
- /-/spiel/031JH220GO000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: htt
- ps://www.google.de/maps?q=Anton-Heuken-Str.+10%2C+47546+Kalkar\nStaffel un
- d Tabelle: https://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-gelder
- n-kreisliga-a-herren-saison2627-niederrhein/-/spieldatum/2026-12-16/staffe
- l/031B925F1400000AVS5489BUVV628VP4-G\nSpielübersicht der Webseite: https:
- //tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
-URL:https://www.fussball.de/spiel/bv-sturm-wissel-tsv-nieukerk/-/spiel/031J
- H220GO000000VS5489BUVVKNMR0J
+UID:032T3HJAOC000000VS5489BTVV1E3JJR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T142500Z
+SUMMARY:C2: H BV Union 05 Krefeld
+LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
+ 7647 Kerken
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  JSG Aldekerk / Nieukerk II – BV Union 05 Krefeld\nArt: Heimspiel\nAnsto
+ ß: Samstag\, 16. Januar 2027\, 14:00 Uhr\nWettbewerb: Kreisfreundschaftss
+ piele\nSpielnummer: 250076068\nStaffel-ID: 250076\nSpielstätte: Kunstrase
+ nplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnsc
+ hrift: Kempener Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrich
+ ter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-ald
+ ekerk-nieukerk-ii-bv-union-05-krefeld/-/spiel/032T3HJAOC000000VS5489BTVV1E
+ 3JJR\nSportanlage in Google Maps: https://www.google.de/maps?q=Kempener+La
+ ndstr.%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/spiel
+ tag/fs-cj-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-sa
+ ison2627-niederrhein/-/spieldatum/2027-01-16/staffel/0316DJ2J20000000VS548
+ 9BTVU7GTVLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.git
+ hub.io/TSV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-bv-union-05-kref
+ eld/-/spiel/032T3HJAOC000000VS5489BTVV1E3JJR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1327,6 +1354,33 @@ DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
  .github.io/TSV9510Tools/index.html?team=jsg-c2
 URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-jsg-kempen-toeni
  sberg-c2/-/spiel/032PTRLKU4000000VS5489BTVSIO88SN
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:032T3H1E98000000VS5489BTVV1E3JJR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270213T120000Z
+DTSTART:20270213T120000Z
+DTEND:20270213T132500Z
+SUMMARY:C2: H FC Concordia Goch
+LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
+ 7647 Kerken
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  JSG Aldekerk / Nieukerk II – FC Concordia Goch\nArt: Heimspiel\nAnstoß
+ : Samstag\, 13. Februar 2027\, 13:00 Uhr\nWettbewerb: Kreisfreundschaftssp
+ iele\nSpielnummer: 250076067\nStaffel-ID: 250076\nSpielstätte: Kunstrasen
+ platz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnsch
+ rift: Kempener Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsricht
+ er: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-alde
+ kerk-nieukerk-ii-fc-concordia-goch/-/spiel/032T3H1E98000000VS5489BTVV1E3JJ
+ R\nSportanlage in Google Maps: https://www.google.de/maps?q=Kempener+Lands
+ tr.%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/spieltag
+ /fs-cj-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-saiso
+ n2627-niederrhein/-/spieldatum/2027-02-13/staffel/0316DJ2J20000000VS5489BT
+ VU7GTVLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github
+ .io/TSV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-fc-concordia-goc
+ h/-/spiel/032T3H1E98000000VS5489BTVV1E3JJR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

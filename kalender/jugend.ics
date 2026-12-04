@@ -882,6 +882,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032T3HJAOC000000VS5489BTVV1E3JJR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T142500Z
+SUMMARY:C2: H BV Union 05 Krefeld
+LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
+ 7647 Kerken
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  JSG Aldekerk / Nieukerk II – BV Union 05 Krefeld\nArt: Heimspiel\nAnsto
+ ß: Samstag\, 16. Januar 2027\, 14:00 Uhr\nWettbewerb: Kreisfreundschaftss
+ piele\nSpielnummer: 250076068\nStaffel-ID: 250076\nSpielstätte: Kunstrase
+ nplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnsc
+ hrift: Kempener Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrich
+ ter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-ald
+ ekerk-nieukerk-ii-bv-union-05-krefeld/-/spiel/032T3HJAOC000000VS5489BTVV1E
+ 3JJR\nSportanlage in Google Maps: https://www.google.de/maps?q=Kempener+La
+ ndstr.%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/spiel
+ tag/fs-cj-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-sa
+ ison2627-niederrhein/-/spieldatum/2027-01-16/staffel/0316DJ2J20000000VS548
+ 9BTVU7GTVLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.git
+ hub.io/TSV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-bv-union-05-kref
+ eld/-/spiel/032T3HJAOC000000VS5489BTVV1E3JJR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032S2GU0E0000000VS5489BTVSC8UI28@tsv-nieukerk-9510.github.io
 DTSTAMP:20270117T100000Z
 DTSTART:20270117T100000Z
@@ -959,6 +986,33 @@ DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
  .github.io/TSV9510Tools/index.html?team=jsg-c2
 URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-jsg-kempen-toeni
  sberg-c2/-/spiel/032PTRLKU4000000VS5489BTVSIO88SN
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:032T3H1E98000000VS5489BTVV1E3JJR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270213T120000Z
+DTSTART:20270213T120000Z
+DTEND:20270213T132500Z
+SUMMARY:C2: H FC Concordia Goch
+LOCATION:Kunstrasenplatz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 4
+ 7647 Kerken
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  JSG Aldekerk / Nieukerk II – FC Concordia Goch\nArt: Heimspiel\nAnstoß
+ : Samstag\, 13. Februar 2027\, 13:00 Uhr\nWettbewerb: Kreisfreundschaftssp
+ iele\nSpielnummer: 250076067\nStaffel-ID: 250076\nSpielstätte: Kunstrasen
+ platz\, FC Aldekerk (Kunstrasen)\, Kempener Landstr.\, 47647 Kerken\nAnsch
+ rift: Kempener Landstr.\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsricht
+ er: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-alde
+ kerk-nieukerk-ii-fc-concordia-goch/-/spiel/032T3H1E98000000VS5489BTVV1E3JJ
+ R\nSportanlage in Google Maps: https://www.google.de/maps?q=Kempener+Lands
+ tr.%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/spieltag
+ /fs-cj-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-saiso
+ n2627-niederrhein/-/spieldatum/2027-02-13/staffel/0316DJ2J20000000VS5489BT
+ VU7GTVLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github
+ .io/TSV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-fc-concordia-goc
+ h/-/spiel/032T3H1E98000000VS5489BTVV1E3JJR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
