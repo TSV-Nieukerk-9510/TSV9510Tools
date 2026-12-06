@@ -10,6 +10,32 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:032P7UL6G4000000VS5489BUVT7T9F23@tsv-nieukerk-9510.github.io
+DTSTAMP:20261206T090000Z
+DTSTART:20261206T090000Z
+DTEND:20261206T104500Z
+SUMMARY:H SV 1926 Rindern
+LOCATION:Halle\, Halle Gesamtschule Goch\, Leeger-Weezer-Weg\, 47574 Goch
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
+ G Nieukerk / Aldekerk – SV 1926 Rindern\nArt: Heimspiel\nAnstoß: Sonnta
+ g\, 6. Dezember 2026\, 10:00 Uhr\nWettbewerb: Hallen-Kreisturnier\nSpielnu
+ mmer: 372415001\nStaffel-ID: 372415\nSpielstätte: Halle\, Halle Gesamtsch
+ ule Goch\, Leeger-Weezer-Weg\, 47574 Goch\nAnschrift: Leeger-Weezer-Weg\, 
+ 47574 Goch\nPlatzart: Halle\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.D
+ E: https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-sv-1926-rindern/-/s
+ piel/032P7UL6G4000000VS5489BUVT7T9F23\nSportanlage in Google Maps: https:/
+ /www.google.de/maps?q=Leeger-Weezer-Weg%2C+47574+Goch\nStaffel und Tabelle
+ : https://www.fussball.de/spieltag/gruppe-a-kreis-kleve-geldern-b-junioren
+ -hallen-kreisturnier-b-junioren-saison2627-niederrhein/-/spieldatum/2026-1
+ 2-06/staffel/032P7TRK68000000VS5489BUVT7T9F23-G\nSpielübersicht der Webse
+ ite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=b-ju
+ nioren-jsg-nieukerk-aldekerk
+URL:https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-sv-1926-rindern/-/s
+ piel/032P7UL6G4000000VS5489BUVT7T9F23
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032P7UL6SG000000VS5489BUVT7T9F23@tsv-nieukerk-9510.github.io
 DTSTAMP:20261206T093000Z
 DTSTART:20261206T093000Z

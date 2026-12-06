@@ -117,4 +117,31 @@ URL:https://www.fussball.de/spiel/jsg-herongen-broekhuysen-tsv-nieukerk/-/s
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:032TVFHF7G000000VS5489BUVSA3K24A@tsv-nieukerk-9510.github.io
+DTSTAMP:20270211T171500Z
+DTSTART:20270211T171500Z
+DTEND:20270211T182500Z
+SUMMARY:H SV Thomasstadt Kempen D2
+LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
+ 7 Kerken
+DESCRIPTION:Mannschaft: D-Junioren - TSV Nieukerk\nBegegnung: TSV Nieukerk 
+ – SV Thomasstadt Kempen D2\nArt: Heimspiel\nAnstoß: Donnerstag\, 11. Fe
+ bruar 2027\, 18:15 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnummer:
+  250080127\nStaffel-ID: 250080\nSpielstätte: Rasenplatz\, Sportanlage TSV
+  Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwe
+ l 16\, 47647 Kerken\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\nSpiel 
+ auf FUSSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-sv-thomasstadt
+ -kempen-d2/-/spiel/032TVFHF7G000000VS5489BUVSA3K24A\nSportanlage in Google
+  Maps: https://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerke
+ n\nStaffel und Tabelle: https://www.fussball.de/spieltag/fs-dj-k-fs-kle-1-
+ kreis-kleve-geldern-d-junioren-kreis-fs-d-junioren-saison2627-niederrhein/
+ -/spieldatum/2027-02-11/staffel/0316IQGDKG000000VS5489BUVSBBVPEU-D\nSpiel
+ übersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/
+ index.html?team=tsv-d1
+URL:https://www.fussball.de/spiel/tsv-nieukerk-sv-thomasstadt-kempen-d2/-/s
+ piel/032TVFHF7G000000VS5489BUVSA3K24A
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
