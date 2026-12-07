@@ -92,33 +92,6 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:031SBMNSJO000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261206T100000Z
-DTSTART:20261206T100000Z
-DTEND:20261206T113500Z
-SUMMARY:A Kevelaerer SV
-LOCATION:Kunstrasenplatz\, Sportplatz bei Scholten Kunstrasen\, Twistedener
-  Str. 285\, 47623 Kevelaer
-DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: Ke
- velaerer SV – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß: Son
- ntag\, 6. Dezember 2026\, 11:00 Uhr\nWettbewerb: Kreisliga A\, 11. Spielta
- g\nSpielnummer: 221770061\nStaffel-ID: 221770\nSpielstätte: Kunstrasenpla
- tz\, Sportplatz bei Scholten Kunstrasen\, Twistedener Str. 285\, 47623 Kev
- elaer\nAnschrift: Twistedener Str. 285\, 47623 Kevelaer\nPlatzart: Kunstra
- sen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.
- de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/spiel/031SBMNSJO000000VS548
- 9BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.de/maps?q=Twis
- tedener+Str.+285%2C+47623+Kevelaer\nStaffel und Tabelle: https://www.fussb
- all.de/spieltag/kreisliga-a-kreis-kleve-geldern-b-junioren-kreisliga-a-b-j
- unioren-saison2627-niederrhein/-/spieldatum/2026-12-13/staffel/031RV62OCO0
- 00004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-nieuker
- k-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
-URL:https://www.fussball.de/spiel/kevelaerer-sv-jsg-nieukerk-aldekerk/-/spi
- el/031SBMNSJO000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031SBMNSJO000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20261213T093000Z
 DTSTART:20261213T093000Z
 DTEND:20261213T110500Z
@@ -355,6 +328,27 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-broekhuysen-herongen-wa-wa-jsg-nieuke
  rk-aldekerk/-/spiel/031SBMO0TG000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031SBMO0CG000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270523T084500Z
+DTSTART:20270523T084500Z
+DTEND:20270523T102000Z
+SUMMARY:A SV 1926 Rindern
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: SV
+  1926 Rindern – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß: S
+ onntag\, 23. Mai 2027\, 10:45 Uhr\nWettbewerb: Kreisliga A\, 20. Spieltag\
+ nSpielnummer: 221770117\nStaffel-ID: 221770\nSchiedsrichter: k. A.\n\nSpie
+ l auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-1926-rindern-jsg-nieuk
+ erk-aldekerk/-/spiel/031SBMO0CG000000VS5489BTVTPHHFPR\nStaffel und Tabelle
+ : https://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-b-junio
+ ren-kreisliga-a-b-junioren-saison2627-niederrhein/-/spieldatum/2027-05-23/
+ staffel/031RV62OCO000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: 
+ https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
+URL:https://www.fussball.de/spiel/sv-1926-rindern-jsg-nieukerk-aldekerk/-/s
+ piel/031SBMO0CG000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
