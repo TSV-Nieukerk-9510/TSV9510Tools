@@ -544,6 +544,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:031JH9A9PK000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T124500Z
+SUMMARY:Herren 2: H Kevelaerer SV II
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
+ I – Kevelaerer SV II\nArt: Heimspiel\nAnstoß: Sonntag\, 25. April 2027\
+ , 13:00 Uhr\nWettbewerb: Kreisliga B\, 24. Spieltag\nSpielnummer: 22060219
+ 0\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, Kunstrasen TSV Nieu
+ kerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwel 16\
+ , 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf F
+ USSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii
+ /-/spiel/031JH9A9PK000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: htt
+ ps://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel
+  und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-gruppe-2-kreis-
+ kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spieldatum/2027-
+ 04-25/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersicht der Webs
+ eite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv
+ -h2
+URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii/-/spiel/
+ 031JH9A9PK000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031JH22B78000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20270425T133000Z
 DTSTART:20270425T133000Z

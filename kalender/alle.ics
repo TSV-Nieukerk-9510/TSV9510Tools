@@ -1275,6 +1275,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032V1HQM9K000000VS5489BTVVR6862L@tsv-nieukerk-9510.github.io
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T112500Z
+SUMMARY:C2: A SV Viktoria Goch II
+LOCATION:Kunstrasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 
+ Goch
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  SV Viktoria Goch II – JSG Aldekerk / Nieukerk II\nArt: Auswärtsspiel\n
+ Anstoß: Sonntag\, 20. Dezember 2026\, 11:00 Uhr\nWettbewerb: Kreisfreunds
+ chaftsspiele\nSpielnummer: 250076071\nStaffel-ID: 250076\nSpielstätte: Ku
+ nstrasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 Goch\nAnsc
+ hrift: Weezer Str. 193\, 47574 Goch\nPlatzart: Kunstrasen\nSchiedsrichter:
+  k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-viktoria
+ -goch-ii-jsg-aldekerk-nieukerk-ii/-/spiel/032V1HQM9K000000VS5489BTVVR6862L
+ \nSportanlage in Google Maps: https://www.google.de/maps?q=Weezer+Str.+193
+ %2C+47574+Goch\nStaffel und Tabelle: https://www.fussball.de/spieltag/fs-c
+ j-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-saison2627
+ -niederrhein/-/spieldatum/2026-12-20/staffel/0316DJ2J20000000VS5489BTVU7GT
+ VLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/T
+ SV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/sv-viktoria-goch-ii-jsg-aldekerk-nieukerk
+ -ii/-/spiel/032V1HQM9K000000VS5489BTVVR6862L
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032TDQC3BG000000VS5489BUVSA3K24A@tsv-nieukerk-9510.github.io
 DTSTAMP:20270109T140000Z
 DTSTART:20270109T140000Z
@@ -2253,6 +2280,33 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-jsg-sge-sv-bedburg-
  hau/-/spiel/031SBMO17K000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031JH9A9PK000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T124500Z
+SUMMARY:Herren 2: H Kevelaerer SV II
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
+ I – Kevelaerer SV II\nArt: Heimspiel\nAnstoß: Sonntag\, 25. April 2027\
+ , 13:00 Uhr\nWettbewerb: Kreisliga B\, 24. Spieltag\nSpielnummer: 22060219
+ 0\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, Kunstrasen TSV Nieu
+ kerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwel 16\
+ , 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf F
+ USSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii
+ /-/spiel/031JH9A9PK000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: htt
+ ps://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel
+  und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-gruppe-2-kreis-
+ kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spieldatum/2027-
+ 04-25/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersicht der Webs
+ eite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv
+ -h2
+URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii/-/spiel/
+ 031JH9A9PK000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

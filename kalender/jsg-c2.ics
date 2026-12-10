@@ -91,6 +91,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032V1HQM9K000000VS5489BTVVR6862L@tsv-nieukerk-9510.github.io
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T112500Z
+SUMMARY:A SV Viktoria Goch II
+LOCATION:Kunstrasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 
+ Goch
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  SV Viktoria Goch II – JSG Aldekerk / Nieukerk II\nArt: Auswärtsspiel\n
+ Anstoß: Sonntag\, 20. Dezember 2026\, 11:00 Uhr\nWettbewerb: Kreisfreunds
+ chaftsspiele\nSpielnummer: 250076071\nStaffel-ID: 250076\nSpielstätte: Ku
+ nstrasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 Goch\nAnsc
+ hrift: Weezer Str. 193\, 47574 Goch\nPlatzart: Kunstrasen\nSchiedsrichter:
+  k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-viktoria
+ -goch-ii-jsg-aldekerk-nieukerk-ii/-/spiel/032V1HQM9K000000VS5489BTVVR6862L
+ \nSportanlage in Google Maps: https://www.google.de/maps?q=Weezer+Str.+193
+ %2C+47574+Goch\nStaffel und Tabelle: https://www.fussball.de/spieltag/fs-c
+ j-k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-saison2627
+ -niederrhein/-/spieldatum/2026-12-20/staffel/0316DJ2J20000000VS5489BTVU7GT
+ VLE-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/T
+ SV9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/sv-viktoria-goch-ii-jsg-aldekerk-nieukerk
+ -ii/-/spiel/032V1HQM9K000000VS5489BTVVR6862L
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032TDQC3BG000000VS5489BUVSA3K24A@tsv-nieukerk-9510.github.io
 DTSTAMP:20270109T140000Z
 DTSTART:20270109T140000Z
