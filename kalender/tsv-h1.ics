@@ -321,4 +321,30 @@ URL:https://www.fussball.de/spiel/tsv-nieukerk-tsv-wachtendonk-wankum/-/spi
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:031JH22A2C000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20270502T133000Z
+DTSTART:20270502T133000Z
+DTEND:20270502T151500Z
+SUMMARY:A SV Grün-Weiß Vernum
+LOCATION:Rasenplatz\, Sportanlage SV GW Vernum\, Vernumer Str. 157\, 47608 
+ Geldern
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: SV Grün-Weiß Ve
+ rnum – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 2. Mai 2027
+ \, 15:30 Uhr\nWettbewerb: Kreisliga A\, 25. Spieltag\nSpielnummer: 2205451
+ 93\nStaffel-ID: 220545\nSpielstätte: Rasenplatz\, Sportanlage SV GW Vernu
+ m\, Vernumer Str. 157\, 47608 Geldern\nAnschrift: Vernumer Str. 157\, 4760
+ 8 Geldern\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBA
+ LL.DE: https://www.fussball.de/spiel/sv-gruen-weiss-vernum-tsv-nieukerk/-/
+ spiel/031JH22A2C000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: https:
+ //www.google.de/maps?q=Vernumer+Str.+157%2C+47608+Geldern\nStaffel und Tab
+ elle: https://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-kre
+ isliga-a-herren-saison2627-niederrhein/-/spieldatum/2027-05-02/staffel/031
+ B925F1400000AVS5489BUVV628VP4-G\nSpielübersicht der Webseite: https://tsv
+ -nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
+URL:https://www.fussball.de/spiel/sv-gruen-weiss-vernum-tsv-nieukerk/-/spie
+ l/031JH22A2C000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

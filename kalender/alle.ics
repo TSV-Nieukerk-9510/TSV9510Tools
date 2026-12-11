@@ -475,33 +475,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031SBS7J90000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20261124T190000Z
-DTSTART:20261124T190000Z
-DTEND:20261124T204500Z
-SUMMARY:A1: H JSG 1.FC Kleve / Rindern II
-LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
- 7 Kerken
-DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
- ung: JSG FC Aldekerk / TSV Nieukerk – JSG 1.FC Kleve / Rindern II\nArt: 
- Heimspiel\nAnstoß: Dienstag\, 24. November 2026\, 20:00 Uhr\nWettbewerb: 
- Kreisliga A\, 9. Spieltag\nSpielnummer: 221773054\nStaffel-ID: 221773\nSpi
- elstätte: Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4
- 7647 Kerken\nAnschrift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Natu
- rrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussba
- ll.de/spiel/jsg-aldekerk-nieukerk-jsg-1fc-kleve-rindern-ii/-/spiel/031SBS7
- J90000000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.
- de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: ht
- tps://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-a-junioren-
- kreisliga-a-a-junioren-saison2627-niederrhein/-/spieldatum/2026-11-24/staf
- fel/031RV8ICJS000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: http
- s://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-a1
-URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-jsg-1fc-kleve-rinde
- rn-ii/-/spiel/031SBS7J90000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:032ICACLSS000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
 DTSTAMP:20261128T084500Z
 DTSTART:20261128T084500Z
@@ -650,24 +623,6 @@ DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
  nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-c2
 URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-ii-kevelaerer-sv-ii
  i/-/spiel/031SBJJN58000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:032GI5UG9O000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
-DTSTAMP:20261203T160000Z
-DTSTART:20261203T160000Z
-DTEND:20261203T170000Z
-SUMMARY:E1: A JSG Uedem / Keppeln / Louisendorf - Kinderfestival
-DESCRIPTION:Mannschaft: E-Junioren - TSV Nieukerk\nBegegnung: JSG Uedem / K
- eppeln / Louisendorf - Kinderfestival – TSV Nieukerk\nArt: Auswärtsspie
- l\nAnstoß: Donnerstag\, 3. Dezember 2026\, 17:00 Uhr\nWettbewerb: Kinderf
- ußball\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussb
- all.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O000000VS5489BUVSGKI48U-G\
- nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510
- Tools/index.html?team=tsv-e1
-URL:https://www.fussball.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O00000
- 0VS5489BUVSGKI48U-G
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1177,6 +1132,24 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:032GI5UG9O000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
+DTSTAMP:20261212T101500Z
+DTSTART:20261212T101500Z
+DTEND:20261212T111500Z
+SUMMARY:E1: A JSG Uedem / Keppeln / Louisendorf - Kinderfestival
+DESCRIPTION:Mannschaft: E-Junioren - TSV Nieukerk\nBegegnung: JSG Uedem / K
+ eppeln / Louisendorf - Kinderfestival – TSV Nieukerk\nArt: Auswärtsspie
+ l\nAnstoß: Samstag\, 12. Dezember 2026\, 11:15 Uhr\nWettbewerb: Kinderfu
+ ßball\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussba
+ ll.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O000000VS5489BUVSGKI48U-G\n
+ Spielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510T
+ ools/index.html?team=tsv-e1
+URL:https://www.fussball.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O00000
+ 0VS5489BUVSGKI48U-G
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032GI4RTSK000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
 DTSTAMP:20261212T101500Z
 DTSTART:20261212T101500Z
@@ -1271,6 +1244,33 @@ DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: TSV Nieukerk –
  ps://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
 URL:https://www.fussball.de/spiel/tsv-nieukerk-sv-viktoria-goch-ii/-/spiel/
  031JH22HN0000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031SBS7J90000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T114500Z
+SUMMARY:A1: H JSG 1.FC Kleve / Rindern II
+LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
+ 7 Kerken
+DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
+ ung: JSG FC Aldekerk / TSV Nieukerk – JSG 1.FC Kleve / Rindern II\nArt: 
+ Heimspiel\nAnstoß: Sonntag\, 20. Dezember 2026\, 11:00 Uhr\nWettbewerb: K
+ reisliga A\, 9. Spieltag\nSpielnummer: 221773054\nStaffel-ID: 221773\nSpie
+ lstätte: Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 47
+ 647 Kerken\nAnschrift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Natur
+ rasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussbal
+ l.de/spiel/jsg-aldekerk-nieukerk-jsg-1fc-kleve-rindern-ii/-/spiel/031SBS7J
+ 90000000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.google.d
+ e/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: htt
+ ps://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-a-junioren-k
+ reisliga-a-a-junioren-saison2627-niederrhein/-/spieldatum/2026-12-20/staff
+ el/031RV8ICJS000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: https
+ ://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-a1
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-jsg-1fc-kleve-rinde
+ rn-ii/-/spiel/031SBS7J90000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2230,33 +2230,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:031SBS7MGS000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20270425T090000Z
-DTSTART:20270425T090000Z
-DTEND:20270425T104500Z
-SUMMARY:A1: A JSG SV/SGE Bedburg-Hau
-LOCATION:Rasenplatz\, Sportanlage SV Bedburg-Hau\, Antoniterstr. 62\, 47551
-  Bedburg-Hau
-DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
- ung: JSG SV/SGE Bedburg-Hau – JSG FC Aldekerk / TSV Nieukerk\nArt: Ausw
- ärtsspiel\nAnstoß: Sonntag\, 25. April 2027\, 11:00 Uhr\nWettbewerb: Kre
- isliga A\, 18. Spieltag\nSpielnummer: 221773108\nStaffel-ID: 221773\nSpiel
- stätte: Rasenplatz\, Sportanlage SV Bedburg-Hau\, Antoniterstr. 62\, 4755
- 1 Bedburg-Hau\nAnschrift: Antoniterstr. 62\, 47551 Bedburg-Hau\nPlatzart: 
- Naturrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fu
- ssball.de/spiel/jsg-sv-sge-bedburg-hau-jsg-aldekerk-nieukerk/-/spiel/031SB
- S7MGS000000VS5489BTVTPHHFPR\nSportanlage in Google Maps: https://www.googl
- e.de/maps?q=Antoniterstr.+62%2C+47551+Bedburg-Hau\nStaffel und Tabelle: ht
- tps://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-a-junioren-
- kreisliga-a-a-junioren-saison2627-niederrhein/-/spieldatum/2027-04-25/staf
- fel/031RV8ICJS000004VS5489BTVTPHHFPR-G\nSpielübersicht der Webseite: http
- s://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-a1
-URL:https://www.fussball.de/spiel/jsg-sv-sge-bedburg-hau-jsg-aldekerk-nieuk
- erk/-/spiel/031SBS7MGS000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:031SBMO17K000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
 DTSTAMP:20270425T090000Z
 DTSTART:20270425T090000Z
@@ -2360,6 +2333,32 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-broekhuysen-herongen-wa-wa-jsg-nieuke
  rk-aldekerk/-/spiel/031SBMO0TG000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031JH22A2C000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
+DTSTAMP:20270502T133000Z
+DTSTART:20270502T133000Z
+DTEND:20270502T151500Z
+SUMMARY:Herren 1: A SV Grün-Weiß Vernum
+LOCATION:Rasenplatz\, Sportanlage SV GW Vernum\, Vernumer Str. 157\, 47608 
+ Geldern
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: SV Grün-Weiß Ve
+ rnum – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 2. Mai 2027
+ \, 15:30 Uhr\nWettbewerb: Kreisliga A\, 25. Spieltag\nSpielnummer: 2205451
+ 93\nStaffel-ID: 220545\nSpielstätte: Rasenplatz\, Sportanlage SV GW Vernu
+ m\, Vernumer Str. 157\, 47608 Geldern\nAnschrift: Vernumer Str. 157\, 4760
+ 8 Geldern\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBA
+ LL.DE: https://www.fussball.de/spiel/sv-gruen-weiss-vernum-tsv-nieukerk/-/
+ spiel/031JH22A2C000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: https:
+ //www.google.de/maps?q=Vernumer+Str.+157%2C+47608+Geldern\nStaffel und Tab
+ elle: https://www.fussball.de/spieltag/kreisliga-a-kreis-kleve-geldern-kre
+ isliga-a-herren-saison2627-niederrhein/-/spieldatum/2027-05-02/staffel/031
+ B925F1400000AVS5489BUVV628VP4-G\nSpielübersicht der Webseite: https://tsv
+ -nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
+URL:https://www.fussball.de/spiel/sv-gruen-weiss-vernum-tsv-nieukerk/-/spie
+ l/031JH22A2C000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

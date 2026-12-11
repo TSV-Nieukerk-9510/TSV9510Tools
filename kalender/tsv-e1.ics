@@ -46,24 +46,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:032GI5UG9O000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
-DTSTAMP:20261203T160000Z
-DTSTART:20261203T160000Z
-DTEND:20261203T170000Z
-SUMMARY:A JSG Uedem / Keppeln / Louisendorf - Kinderfestival
-DESCRIPTION:Mannschaft: E-Junioren - TSV Nieukerk\nBegegnung: JSG Uedem / K
- eppeln / Louisendorf - Kinderfestival – TSV Nieukerk\nArt: Auswärtsspie
- l\nAnstoß: Donnerstag\, 3. Dezember 2026\, 17:00 Uhr\nWettbewerb: Kinderf
- ußball\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussb
- all.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O000000VS5489BUVSGKI48U-G\
- nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510
- Tools/index.html?team=tsv-e1
-URL:https://www.fussball.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O00000
- 0VS5489BUVSGKI48U-G
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:032GI5UG9K000004VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
 DTSTAMP:20261208T160000Z
 DTSTART:20261208T160000Z
@@ -78,6 +60,24 @@ DESCRIPTION:Mannschaft: E-Junioren - TSV Nieukerk\nBegegnung: TSV Nieukerk
   https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-e1
 URL:https://www.fussball.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9K00000
  4VS5489BUVSGKI48U-G
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:032GI5UG9O000000VS5489BUVSGKI48U-G@tsv-nieukerk-9510.github.io
+DTSTAMP:20261212T101500Z
+DTSTART:20261212T101500Z
+DTEND:20261212T111500Z
+SUMMARY:A JSG Uedem / Keppeln / Louisendorf - Kinderfestival
+DESCRIPTION:Mannschaft: E-Junioren - TSV Nieukerk\nBegegnung: JSG Uedem / K
+ eppeln / Louisendorf - Kinderfestival – TSV Nieukerk\nArt: Auswärtsspie
+ l\nAnstoß: Samstag\, 12. Dezember 2026\, 11:15 Uhr\nWettbewerb: Kinderfu
+ ßball\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussba
+ ll.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O000000VS5489BUVSGKI48U-G\n
+ Spielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510T
+ ools/index.html?team=tsv-e1
+URL:https://www.fussball.de/spieltag/tsv-nieukerk/-/staffel/032GI5UG9O00000
+ 0VS5489BUVSGKI48U-G
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
