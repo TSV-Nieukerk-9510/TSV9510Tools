@@ -352,4 +352,31 @@ URL:https://www.fussball.de/spiel/sv-1926-rindern-jsg-nieukerk-aldekerk/-/s
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:031SBMO06S000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270530T090000Z
+DTSTART:20270530T090000Z
+DTEND:20270530T103500Z
+SUMMARY:A SV 19 Straelen II
+LOCATION:Rasenplatz\, SV Straelen Nebenplatz 1\, Römerstr. 49\, 47638 Stra
+ elen
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: SV
+  19 Straelen II – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß:
+  Sonntag\, 30. Mai 2027\, 11:00 Uhr\nWettbewerb: Kreisliga A\, 21. Spielta
+ g\nSpielnummer: 221770126\nStaffel-ID: 221770\nSpielstätte: Rasenplatz\, 
+ SV Straelen Nebenplatz 1\, Römerstr. 49\, 47638 Straelen\nAnschrift: Röm
+ erstr. 49\, 47638 Straelen\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\
+ nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-19-straelen-ii-js
+ g-nieukerk-aldekerk/-/spiel/031SBMO06S000000VS5489BTVTPHHFPR\nSportanlage 
+ in Google Maps: https://www.google.de/maps?q=R%C3%B6merstr.+49%2C+47638+St
+ raelen\nStaffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-a-
+ kreis-kleve-geldern-b-junioren-kreisliga-a-b-junioren-saison2627-niederrhe
+ in/-/spieldatum/2027-05-30/staffel/031RV62OCO000004VS5489BTVTPHHFPR-G\nSpi
+ elübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tool
+ s/index.html?team=jsg-b1
+URL:https://www.fussball.de/spiel/sv-19-straelen-ii-jsg-nieukerk-aldekerk/-
+ /spiel/031SBMO06S000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

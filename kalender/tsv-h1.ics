@@ -113,6 +113,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0330GSPA14000000VS5489BTVV2QLM6T@tsv-nieukerk-9510.github.io
+DTSTAMP:20270124T140000Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:A VfL Rheinhausen
+LOCATION:Kunstrasenplatz\, Stadion Bergheim Hauptplatz\, In den Peschen 100
+ \, 47228 Duisburg
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: VfL Rheinhausen 
+ – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 24. Januar 2027\
+ , 15:00 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnummer: 250030279\
+ nStaffel-ID: 250030\nSpielstätte: Kunstrasenplatz\, Stadion Bergheim Haup
+ tplatz\, In den Peschen 100\, 47228 Duisburg\nAnschrift: In den Peschen 10
+ 0\, 47228 Duisburg\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel a
+ uf FUSSBALL.DE: https://www.fussball.de/spiel/vfl-rheinhausen-tsv-nieukerk
+ /-/spiel/0330GSPA14000000VS5489BTVV2QLM6T\nSportanlage in Google Maps: htt
+ ps://www.google.de/maps?q=In+den+Peschen+100%2C+47228+Duisburg\nStaffel un
+ d Tabelle: https://www.fussball.de/spieltag/fs-h-k-fs-mo-1-kreis-moers-kre
+ is-fs-herren-saison2627-niederrhein/-/spieldatum/2027-01-24/staffel/0313D9
+ LELC000000VS5489BUVSBBVPEU-D\nSpielübersicht der Webseite: https://tsv-ni
+ eukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
+URL:https://www.fussball.de/spiel/vfl-rheinhausen-tsv-nieukerk/-/spiel/0330
+ GSPA14000000VS5489BTVV2QLM6T
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031JH22G8G000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20270228T140000Z
 DTSTART:20270228T140000Z

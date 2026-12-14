@@ -1405,6 +1405,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0330GSPA14000000VS5489BTVV2QLM6T@tsv-nieukerk-9510.github.io
+DTSTAMP:20270124T140000Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:Herren 1: A VfL Rheinhausen
+LOCATION:Kunstrasenplatz\, Stadion Bergheim Hauptplatz\, In den Peschen 100
+ \, 47228 Duisburg
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk\nBegegnung: VfL Rheinhausen 
+ – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 24. Januar 2027\
+ , 15:00 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnummer: 250030279\
+ nStaffel-ID: 250030\nSpielstätte: Kunstrasenplatz\, Stadion Bergheim Haup
+ tplatz\, In den Peschen 100\, 47228 Duisburg\nAnschrift: In den Peschen 10
+ 0\, 47228 Duisburg\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel a
+ uf FUSSBALL.DE: https://www.fussball.de/spiel/vfl-rheinhausen-tsv-nieukerk
+ /-/spiel/0330GSPA14000000VS5489BTVV2QLM6T\nSportanlage in Google Maps: htt
+ ps://www.google.de/maps?q=In+den+Peschen+100%2C+47228+Duisburg\nStaffel un
+ d Tabelle: https://www.fussball.de/spieltag/fs-h-k-fs-mo-1-kreis-moers-kre
+ is-fs-herren-saison2627-niederrhein/-/spieldatum/2027-01-24/staffel/0313D9
+ LELC000000VS5489BUVSBBVPEU-D\nSpielübersicht der Webseite: https://tsv-ni
+ eukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h1
+URL:https://www.fussball.de/spiel/vfl-rheinhausen-tsv-nieukerk/-/spiel/0330
+ GSPA14000000VS5489BTVV2QLM6T
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032PTRLKU4000000VS5489BTVSIO88SN@tsv-nieukerk-9510.github.io
 DTSTAMP:20270206T130000Z
 DTSTART:20270206T130000Z
@@ -2434,6 +2460,33 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: SV
  https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/sv-1926-rindern-jsg-nieukerk-aldekerk/-/s
  piel/031SBMO0CG000000VS5489BTVTPHHFPR
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:031SBMO06S000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
+DTSTAMP:20270530T090000Z
+DTSTART:20270530T090000Z
+DTEND:20270530T103500Z
+SUMMARY:B1: A SV 19 Straelen II
+LOCATION:Rasenplatz\, SV Straelen Nebenplatz 1\, Römerstr. 49\, 47638 Stra
+ elen
+DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: SV
+  19 Straelen II – JSG Nieukerk / Aldekerk\nArt: Auswärtsspiel\nAnstoß:
+  Sonntag\, 30. Mai 2027\, 11:00 Uhr\nWettbewerb: Kreisliga A\, 21. Spielta
+ g\nSpielnummer: 221770126\nStaffel-ID: 221770\nSpielstätte: Rasenplatz\, 
+ SV Straelen Nebenplatz 1\, Römerstr. 49\, 47638 Straelen\nAnschrift: Röm
+ erstr. 49\, 47638 Straelen\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\
+ nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-19-straelen-ii-js
+ g-nieukerk-aldekerk/-/spiel/031SBMO06S000000VS5489BTVTPHHFPR\nSportanlage 
+ in Google Maps: https://www.google.de/maps?q=R%C3%B6merstr.+49%2C+47638+St
+ raelen\nStaffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-a-
+ kreis-kleve-geldern-b-junioren-kreisliga-a-b-junioren-saison2627-niederrhe
+ in/-/spieldatum/2027-05-30/staffel/031RV62OCO000004VS5489BTVTPHHFPR-G\nSpi
+ elübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tool
+ s/index.html?team=jsg-b1
+URL:https://www.fussball.de/spiel/sv-19-straelen-ii-jsg-nieukerk-aldekerk/-
+ /spiel/031SBMO06S000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
