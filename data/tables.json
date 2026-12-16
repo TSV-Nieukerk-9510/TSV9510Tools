@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:37:45+00:00",
+  "generated": "2026-12-16T21:06:43+00:00",
   "season": "2627",
   "count": 8,
   "tables": {
@@ -555,6 +555,20 @@
         {
           "cells": [
             "5.",
+            "JSG 1.FC Kleve / Rindern II",
+            "10",
+            "5",
+            "1",
+            "4",
+            "27 : 22",
+            "5",
+            "16"
+          ],
+          "own": false
+        },
+        {
+          "cells": [
+            "6.",
             "JSG FC Aldekerk / TSV Nieukerk",
             "10",
             "5",
@@ -568,28 +582,14 @@
         },
         {
           "cells": [
-            "6.",
-            "JSG Vikt. Winnekendonk / TSV Weeze",
-            "9",
-            "4",
-            "1",
-            "4",
-            "30 : 27",
-            "3",
-            "13"
-          ],
-          "own": false
-        },
-        {
-          "cells": [
             "7.",
-            "JSG 1.FC Kleve / Rindern II",
-            "9",
+            "JSG Vikt. Winnekendonk / TSV Weeze",
+            "10",
             "4",
             "1",
-            "4",
-            "24 : 21",
-            "3",
+            "5",
+            "31 : 30",
+            "1",
             "13"
           ],
           "own": false
@@ -867,28 +867,28 @@
         {
           "cells": [
             "1.",
-            "Alemannia Pfalzdorf",
+            "SV Viktoria Goch",
+            "9",
             "8",
-            "8",
+            "1",
             "0",
-            "0",
-            "52 : 7",
-            "45",
-            "24"
+            "44 : 6",
+            "38",
+            "25"
           ],
           "own": false
         },
         {
           "cells": [
             "2.",
-            "SV Viktoria Goch",
+            "Alemannia Pfalzdorf",
+            "9",
             "8",
-            "7",
-            "1",
             "0",
-            "40 : 6",
-            "34",
-            "22"
+            "1",
+            "52 : 11",
+            "41",
+            "24"
           ],
           "own": false
         },
