@@ -1378,6 +1378,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0331HJRIQO000000VS5489BTVUE3G84H@tsv-nieukerk-9510.github.io
+DTSTAMP:20270123T133000Z
+DTSTART:20270123T133000Z
+DTEND:20270123T145500Z
+SUMMARY:C1: A SUS 08 Krefeld C1
+LOCATION:Kunstrasenplatz\, Horkesgath\, Horkesgath 15\, 47803 Krefeld
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk\nBegegnung: SU
+ S 08 Krefeld C1 – JSG Aldekerk / Nieukerk\nArt: Auswärtsspiel\nAnstoß:
+  Samstag\, 23. Januar 2027\, 14:30 Uhr\nWettbewerb: Kreisfreundschaftsspie
+ le\nSpielnummer: 250061247\nStaffel-ID: 250061\nSpielstätte: Kunstrasenpl
+ atz\, Horkesgath\, Horkesgath 15\, 47803 Krefeld\nAnschrift: Horkesgath 15
+ \, 47803 Krefeld\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf
+  FUSSBALL.DE: https://www.fussball.de/spiel/sus-08-krefeld-c1-jsg-aldekerk
+ -nieukerk/-/spiel/0331HJRIQO000000VS5489BTVUE3G84H\nSportanlage in Google 
+ Maps: https://www.google.de/maps?q=Horkesgath+15%2C+47803+Krefeld\nStaffel
+  und Tabelle: https://www.fussball.de/spieltag/fs-cj-k-fs-kk-1-kreis-kempe
+ n-krefeld-c-junioren-kreis-fs-c-junioren-saison2627-niederrhein/-/spieldat
+ um/2027-01-23/staffel/0315V5NVOG000000VS5489BUVSBBVPEU-D\nSpielübersicht 
+ der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?
+ team=jsg-c1
+URL:https://www.fussball.de/spiel/sus-08-krefeld-c1-jsg-aldekerk-nieukerk/-
+ /spiel/0331HJRIQO000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032RDMGQM0000000VS5489BTVSC8UI28@tsv-nieukerk-9510.github.io
 DTSTAMP:20270124T100000Z
 DTSTART:20270124T100000Z
