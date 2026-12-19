@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:13:58+00:00",
+  "generated": "2026-12-19T17:09:19+00:00",
   "season": "2627",
   "count": 8,
   "tables": {
@@ -909,6 +909,20 @@
         {
           "cells": [
             "4.",
+            "JSG Ho-Ha / Kessel / Asperden",
+            "9",
+            "5",
+            "0",
+            "4",
+            "30 : 18",
+            "12",
+            "15"
+          ],
+          "own": false
+        },
+        {
+          "cells": [
+            "5.",
             "JSG Aldekerk / Nieukerk",
             "9",
             "5",
@@ -919,20 +933,6 @@
             "15"
           ],
           "own": true
-        },
-        {
-          "cells": [
-            "5.",
-            "JSG Ho-Ha / Kessel / Asperden",
-            "8",
-            "4",
-            "0",
-            "4",
-            "26 : 16",
-            "10",
-            "12"
-          ],
-          "own": false
         },
         {
           "cells": [
@@ -952,12 +952,12 @@
           "cells": [
             "7.",
             "JSG Herongen / Broekhuysen / Wa-Wa",
-            "8",
+            "9",
             "3",
             "1",
-            "4",
-            "25 : 15",
-            "10",
+            "5",
+            "27 : 19",
+            "8",
             "10"
           ],
           "own": false
