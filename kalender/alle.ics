@@ -1398,6 +1398,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0334EFNLM4000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
+DTSTAMP:20270123T120000Z
+DTSTART:20270123T120000Z
+DTEND:20270123T131000Z
+SUMMARY:D-Juniorinnen: A SC Rhenania Hinsbeck U13
+LOCATION:Kunstrasenplatz\, Sportplatz Hinsbeck\, Höhenweg 18\, 41334 Nette
+ tal
+DESCRIPTION:Mannschaft: D-Juniorinnen - TSV Nieukerk\nBegegnung: SC Rhenani
+ a Hinsbeck U13 – TSV Nieukerk\nArt: Auswärtsspiel\nAnstoß: Samstag\, 2
+ 3. Januar 2027\, 13:00 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnum
+ mer: 250176013\nStaffel-ID: 250176\nSpielstätte: Kunstrasenplatz\, Sportp
+ latz Hinsbeck\, Höhenweg 18\, 41334 Nettetal\nAnschrift: Höhenweg 18\, 4
+ 1334 Nettetal\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf FU
+ SSBALL.DE: https://www.fussball.de/spiel/sc-rhenania-hinsbeck-u13-tsv-nieu
+ kerk/-/spiel/0334EFNLM4000000VS5489BUVVI69V28\nSportanlage in Google Maps:
+  https://www.google.de/maps?q=H%C3%B6henweg+18%2C+41334+Nettetal\nStaffel 
+ und Tabelle: https://www.fussball.de/spieltag/fs-dm-k-fs-kk-1-kreis-kempen
+ -krefeld-d-juniorinnen-kreis-fs-d-juniorinnen-saison2627-niederrhein/-/spi
+ eldatum/2027-01-23/staffel/031HC5DVMG000000VS5489BUVSJ4CRAP-D\nSpielübers
+ icht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.
+ html?team=tsv-dm
+URL:https://www.fussball.de/spiel/sc-rhenania-hinsbeck-u13-tsv-nieukerk/-/s
+ piel/0334EFNLM4000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:0331HJRIQO000000VS5489BTVUE3G84H@tsv-nieukerk-9510.github.io
 DTSTAMP:20270123T133000Z
 DTSTART:20270123T133000Z
