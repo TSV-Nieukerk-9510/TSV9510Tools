@@ -1006,6 +1006,28 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0334R8PVEG000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
+DTSTAMP:20270206T100000Z
+DTSTART:20270206T100000Z
+DTEND:20270206T112500Z
+SUMMARY:C1: A 1. FC Lintfort I
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk\nBegegnung: 1.
+  FC Lintfort I – JSG Aldekerk / Nieukerk\nArt: Auswärtsspiel\nAnstoß: 
+ Samstag\, 6. Februar 2027\, 11:00 Uhr\nWettbewerb: Landesfreundschaftsspie
+ le\nSpielnummer: 250072527\nStaffel-ID: 250072\nSchiedsrichter: k. A.\n\nS
+ piel auf FUSSBALL.DE: https://www.fussball.de/spiel/1-fc-lintfort-i-jsg-al
+ dekerk-nieukerk/-/spiel/0334R8PVEG000000VS5489BUVVI69V28\nStaffel und Tabe
+ lle: https://www.fussball.de/spieltag/freundschaftsspiel-c-junioren-nieder
+ rhein-c-junioren-landes-fs-c-junioren-saison2627-niederrhein/-/spieldatum/
+ 2027-02-06/staffel/0316AGHNC0000000VS5489BUVSBBVPEU-D\nSpielübersicht der
+  Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?tea
+ m=jsg-c1
+URL:https://www.fussball.de/spiel/1-fc-lintfort-i-jsg-aldekerk-nieukerk/-/s
+ piel/0334R8PVEG000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:032PTRLKU4000000VS5489BTVSIO88SN@tsv-nieukerk-9510.github.io
 DTSTAMP:20270206T130000Z
 DTSTART:20270206T130000Z
