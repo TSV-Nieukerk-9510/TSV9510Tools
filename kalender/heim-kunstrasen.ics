@@ -387,6 +387,33 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:03355VBE78000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
+DTSTAMP:20270123T093000Z
+DTSTART:20270123T093000Z
+DTEND:20270123T104000Z
+SUMMARY:D-Juniorinnen: H SC Rhenania Hinsbeck U13
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
+DESCRIPTION:Mannschaft: D-Juniorinnen - TSV Nieukerk\nBegegnung: TSV Nieuke
+ rk – SC Rhenania Hinsbeck U13\nArt: Heimspiel\nAnstoß: Samstag\, 23. Ja
+ nuar 2027\, 10:30 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnummer: 
+ 250149009\nStaffel-ID: 250149\nSpielstätte: Kunstrasenplatz\, Kunstrasen 
+ TSV Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen D
+ üwel 16\, 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSp
+ iel auf FUSSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-sc-rhenani
+ a-hinsbeck-u13/-/spiel/03355VBE78000000VS5489BUVVI69V28\nSportanlage in Go
+ ogle Maps: https://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+K
+ erken\nStaffel und Tabelle: https://www.fussball.de/spieltag/fs-dm-k-fs-kl
+ e-1-kreis-kleve-geldern-d-juniorinnen-kreis-fs-d-juniorinnen-saison2627-ni
+ ederrhein/-/spieldatum/2027-01-23/staffel/031B8RQ8IC000000VS5489BTVSK8S3O6
+ -D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV9
+ 510Tools/index.html?team=tsv-dm
+URL:https://www.fussball.de/spiel/tsv-nieukerk-sc-rhenania-hinsbeck-u13/-/s
+ piel/03355VBE78000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031JH9AEG8000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20270307T120000Z
 DTSTART:20270307T120000Z
