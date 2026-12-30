@@ -1006,6 +1006,60 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0335QVMNUS000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
+DTSTAMP:20270131T100000Z
+DTSTART:20270131T100000Z
+DTEND:20270131T112500Z
+SUMMARY:C2: A SV Viktoria Goch II
+LOCATION:Kunstrasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 
+ Goch
+DESCRIPTION:Mannschaft: C-Junioren - JSG Aldekerk / Nieukerk II\nBegegnung:
+  SV Viktoria Goch II – JSG Aldekerk / Nieukerk II\nArt: Auswärtsspiel\n
+ Anstoß: Sonntag\, 31. Januar 2027\, 11:00 Uhr\nWettbewerb: Kreisfreundsch
+ aftsspiele\nSpielnummer: 250076080\nStaffel-ID: 250076\nSpielstätte: Kuns
+ trasenplatz\, Kunstrasen Stadt Goch\, Weezer Str. 193\, 47574 Goch\nAnschr
+ ift: Weezer Str. 193\, 47574 Goch\nPlatzart: Kunstrasen\nSchiedsrichter: k
+ . A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/sv-viktoria-g
+ och-ii-jsg-aldekerk-nieukerk-ii/-/spiel/0335QVMNUS000000VS5489BUVVI69V28\n
+ Sportanlage in Google Maps: https://www.google.de/maps?q=Weezer+Str.+193%2
+ C+47574+Goch\nStaffel und Tabelle: https://www.fussball.de/spieltag/fs-cj-
+ k-fs-kle-1-kreis-kleve-geldern-c-junioren-kreis-fs-c-junioren-saison2627-n
+ iederrhein/-/spieldatum/2027-01-31/staffel/0316DJ2J20000000VS5489BTVU7GTVL
+ E-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.github.io/TSV
+ 9510Tools/index.html?team=jsg-c2
+URL:https://www.fussball.de/spiel/sv-viktoria-goch-ii-jsg-aldekerk-nieukerk
+ -ii/-/spiel/0335QVMNUS000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0335Q4CVV8000000VS5489BTVUE3G84H@tsv-nieukerk-9510.github.io
+DTSTAMP:20270205T173000Z
+DTSTART:20270205T173000Z
+DTEND:20270205T191500Z
+SUMMARY:A1: H JSG GW Vernum / RW Geldern
+LOCATION:Rasenplatz\, Sportanlage FC Aldekerk\, Kempener Landstr.\, 47647 K
+ erken
+DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
+ ung: JSG Aldekerk / Nieukerk – JSG GW Vernum / RW Geldern\nArt: Heimspie
+ l\nAnstoß: Freitag\, 5. Februar 2027\, 18:30 Uhr\nWettbewerb: Kreisfreund
+ schaftsspiele\nSpielnummer: 250152052\nStaffel-ID: 250152\nSpielstätte: R
+ asenplatz\, Sportanlage FC Aldekerk\, Kempener Landstr.\, 47647 Kerken\nAn
+ schrift: Kempener Landstr.\, 47647 Kerken\nPlatzart: Naturrasen\nSchiedsri
+ chter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-a
+ ldekerk-nieukerk-jsg-gw-vernum-rw-geldern/-/spiel/0335Q4CVV8000000VS5489BT
+ VUE3G84H\nSportanlage in Google Maps: https://www.google.de/maps?q=Kempene
+ r+Landstr.%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/s
+ pieltag/fs-aj-k-fs-kle-1-kreis-kleve-geldern-a-junioren-kreis-fs-a-juniore
+ n-saison2627-niederrhein/-/spieldatum/2027-02-05/staffel/031BEDUGSS000000V
+ S5489BUVUR5FS5A-D\nSpielübersicht der Webseite: https://tsv-nieukerk-9510
+ .github.io/TSV9510Tools/index.html?team=jsg-a1
+URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-jsg-gw-vernum-rw-ge
+ ldern/-/spiel/0335Q4CVV8000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:0334R8PVEG000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
 DTSTAMP:20270206T100000Z
 DTSTART:20270206T100000Z
@@ -1509,33 +1563,6 @@ DESCRIPTION:Mannschaft: B-Junioren - JSG Nieukerk / Aldekerk\nBegegnung: JS
  9510Tools/index.html?team=jsg-b1
 URL:https://www.fussball.de/spiel/jsg-nieukerk-aldekerk-jsg-sge-sv-bedburg-
  hau/-/spiel/031SBMO17K000000VS5489BTVTPHHFPR
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031SBS7M3O000000VS5489BTVTPHHFPR@tsv-nieukerk-9510.github.io
-DTSTAMP:20270502T090000Z
-DTSTART:20270502T090000Z
-DTEND:20270502T104500Z
-SUMMARY:A1: H SV Viktoria Goch
-LOCATION:Rasenplatz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 4764
- 7 Kerken
-DESCRIPTION:Mannschaft: A-Junioren - JSG FC Aldekerk / TSV Nieukerk\nBegegn
- ung: JSG FC Aldekerk / TSV Nieukerk – SV Viktoria Goch\nArt: Heimspiel\n
- Anstoß: Sonntag\, 2. Mai 2027\, 11:00 Uhr\nWettbewerb: Kreisliga A\, 19. 
- Spieltag\nSpielnummer: 221773112\nStaffel-ID: 221773\nSpielstätte: Rasenp
- latz\, Sportanlage TSV Nieukerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnsc
- hrift: Am Aermen Düwel 16\, 47647 Kerken\nPlatzart: Naturrasen\nSchiedsri
- chter: k. A.\n\nSpiel auf FUSSBALL.DE: https://www.fussball.de/spiel/jsg-a
- ldekerk-nieukerk-sv-viktoria-goch/-/spiel/031SBS7M3O000000VS5489BTVTPHHFPR
- \nSportanlage in Google Maps: https://www.google.de/maps?q=Am+Aermen+D%C3%
- BCwel+16%2C+47647+Kerken\nStaffel und Tabelle: https://www.fussball.de/spi
- eltag/kreisliga-a-kreis-kleve-geldern-a-junioren-kreisliga-a-a-junioren-sa
- ison2627-niederrhein/-/spieldatum/2027-05-02/staffel/031RV8ICJS000004VS548
- 9BTVTPHHFPR-G\nSpielübersicht der Webseite: https://tsv-nieukerk-9510.git
- hub.io/TSV9510Tools/index.html?team=jsg-a1
-URL:https://www.fussball.de/spiel/jsg-aldekerk-nieukerk-sv-viktoria-goch/-/
- spiel/031SBS7M3O000000VS5489BTVTPHHFPR
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
