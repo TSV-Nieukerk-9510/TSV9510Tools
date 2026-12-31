@@ -143,6 +143,32 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:03361DQEVO000000VS5489BUVVI69V28@tsv-nieukerk-9510.github.io
+DTSTAMP:20270221T120000Z
+DTSTART:20270221T120000Z
+DTEND:20270221T134500Z
+SUMMARY:H SV Issum II
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
+DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
+ I – SV Issum II\nArt: Heimspiel\nAnstoß: Sonntag\, 21. Februar 2027\, 1
+ 3:00 Uhr\nWettbewerb: Kreisfreundschaftsspiele\nSpielnummer: 250062379\nSt
+ affel-ID: 250062\nSpielstätte: Kunstrasenplatz\, Kunstrasen TSV Nieukerk\
+ , Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwel 16\, 476
+ 47 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf FUSSBA
+ LL.DE: https://www.fussball.de/spiel/tsv-nieukerk-ii-sv-issum-ii/-/spiel/0
+ 3361DQEVO000000VS5489BUVVI69V28\nSportanlage in Google Maps: https://www.g
+ oogle.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel und Tabel
+ le: https://www.fussball.de/spieltag/fs-h-k-fs-kle-1-kreis-kleve-geldern-k
+ reis-fs-herren-saison2627-niederrhein/-/spieldatum/2027-02-21/staffel/0316
+ 27KI4S000000VS5489BTVU7GTVLE-D\nSpielübersicht der Webseite: https://tsv-
+ nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h2
+URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-sv-issum-ii/-/spiel/03361
+ DQEVO000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:031JH9AETK000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
 DTSTAMP:20270226T190000Z
 DTSTART:20270226T190000Z
@@ -333,42 +359,24 @@ DTSTAMP:20270425T110000Z
 DTSTART:20270425T110000Z
 DTEND:20270425T124500Z
 SUMMARY:H Kevelaerer SV II
+LOCATION:Kunstrasenplatz\, Kunstrasen TSV Nieukerk\, Am Aermen Düwel 16\, 
+ 47647 Kerken
 DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: TSV Nieukerk I
  I – Kevelaerer SV II\nArt: Heimspiel\nAnstoß: Sonntag\, 25. April 2027\
- , 13:00 Uhr\nWettbewerb: Kreisliga B\nPlatzart: Kunstrasen * (angenommen\,
-  FUSSBALL.DE nennt keine Platzart)\nSchiedsrichter: k. A.\n\nSpiel auf FUS
- SBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii/-
- /spiel/031JH9A9PK000000VS5489BUVVKNMR0J\nSpielübersicht der Webseite: htt
- ps://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv-h2
+ , 13:00 Uhr\nWettbewerb: Kreisliga B\, 24. Spieltag\nSpielnummer: 22060219
+ 0\nStaffel-ID: 220602\nSpielstätte: Kunstrasenplatz\, Kunstrasen TSV Nieu
+ kerk\, Am Aermen Düwel 16\, 47647 Kerken\nAnschrift: Am Aermen Düwel 16\
+ , 47647 Kerken\nPlatzart: Kunstrasen\nSchiedsrichter: k. A.\n\nSpiel auf F
+ USSBALL.DE: https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii
+ /-/spiel/031JH9A9PK000000VS5489BUVVKNMR0J\nSportanlage in Google Maps: htt
+ ps://www.google.de/maps?q=Am+Aermen+D%C3%BCwel+16%2C+47647+Kerken\nStaffel
+  und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-gruppe-2-kreis-
+ kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spieldatum/2027-
+ 04-25/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersicht der Webs
+ eite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?team=tsv
+ -h2
 URL:https://www.fussball.de/spiel/tsv-nieukerk-ii-kevelaerer-sv-ii/-/spiel/
  031JH9A9PK000000VS5489BUVVKNMR0J
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:031JH9A8E0000000VS5489BUVVKNMR0J@tsv-nieukerk-9510.github.io
-DTSTAMP:20270502T111500Z
-DTSTART:20270502T111500Z
-DTEND:20270502T130000Z
-SUMMARY:A SV Grün-Weiß Vernum II
-LOCATION:Rasenplatz\, Sportanlage SV GW Vernum\, Vernumer Str. 157\, 47608 
- Geldern
-DESCRIPTION:Mannschaft: Herren - TSV Nieukerk II\nBegegnung: SV Grün-Weiß
-  Vernum II – TSV Nieukerk II\nArt: Auswärtsspiel\nAnstoß: Sonntag\, 2.
-  Mai 2027\, 13:15 Uhr\nWettbewerb: Kreisliga B\, 25. Spieltag\nSpielnummer
- : 220602193\nStaffel-ID: 220602\nSpielstätte: Rasenplatz\, Sportanlage SV
-  GW Vernum\, Vernumer Str. 157\, 47608 Geldern\nAnschrift: Vernumer Str. 1
- 57\, 47608 Geldern\nPlatzart: Naturrasen\nSchiedsrichter: k. A.\n\nSpiel a
- uf FUSSBALL.DE: https://www.fussball.de/spiel/sv-gruen-weiss-vernum-ii-tsv
- -nieukerk-ii/-/spiel/031JH9A8E0000000VS5489BUVVKNMR0J\nSportanlage in Goog
- le Maps: https://www.google.de/maps?q=Vernumer+Str.+157%2C+47608+Geldern\n
- Staffel und Tabelle: https://www.fussball.de/spieltag/kreisliga-b-gruppe-2
- -kreis-kleve-geldern-kreisliga-b-herren-saison2627-niederrhein/-/spieldatu
- m/2027-05-02/staffel/031JAMD8UG000009VS5489BUVVKNMR0J-G\nSpielübersicht d
- er Webseite: https://tsv-nieukerk-9510.github.io/TSV9510Tools/index.html?t
- eam=tsv-h2
-URL:https://www.fussball.de/spiel/sv-gruen-weiss-vernum-ii-tsv-nieukerk-ii/
- -/spiel/031JH9A8E0000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
